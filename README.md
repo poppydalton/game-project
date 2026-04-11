@@ -2,7 +2,7 @@
 Project Card Game
 
 # Game Objective
-This game is to test reaction time. You will click on "red" or "black" based off the suite and color of the card shown. After 10 cards, the timer stops, and your name and time will be recorded on the leaderboard.
+This game is to test reaction time. After clicking "Start Game", you will click on "red" or "black" based off the suite and color of the card shown. After 10 cards, the timer stops, and your name and time will be recorded on the leaderboard. There are more rules explaining the concept of the game when you click on "How to Play" in the navbar. 
 
 # Tech Used
 HTML5
