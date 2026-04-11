@@ -6,9 +6,13 @@ This game is to test reaction time. After clicking "Start Game", you will click 
 
 # Tech Used
 HTML5
+
 JAVASCRIPT
+
 CSS
+
 LocalStorage
+
 Bootstrap 5
 
 # Resource Links
