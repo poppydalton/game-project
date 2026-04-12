@@ -1,21 +1,18 @@
-/* Define Google Font */
 body {
-    font-family: 'Bitcount Grid Double', sans-serif; /* Added Google Font here */
+    font-family: 'Bitcount Grid Double', sans-serif;
 }
 
-/* Define CSS Variables for colors */
 :root {
-    --red-color: red;  /* Added color variable for Red */
-    --black-color: black;  /* Added color variable for Black */
-    --card-width: 100px;  /* Added width variable for cards */
-    --card-height: 140px;  /* Added height variable for cards */
+    --red-color: red;
+    --black-color: black;
+    --card-width: 100px;
+    --card-height: 140px;
 }
 
-/* Card styles */
 #card {
     font-size: 80px;
-    width: var(--card-width); /* Using CSS variable */
-    height: var(--card-height); /* Using CSS variable */
+    width: var(--card-width);
+    height: var(--card-height);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -23,34 +20,39 @@ body {
     border: 2px solid #ccc;
     border-radius: 5px;
     margin: 0 auto;
-    color: var(--black-color); /* Using CSS variable */
+    color: var(--black-color);
 }
 
 #card.red {
-    color: var(--red-color); /* Red for Hearts and Diamonds */
+    color: var(--red-color);
 }
 
 #card.black {
-    color: var(--black-color); /* Black for Spades and Clubs */
+    color: var(--black-color);
 }
 
 #score,
 #timer {
-    font-size: 20px;
+    font-size: 1.5rem;
     font-weight: bold;
+    color: #000;
 }
 
 button {
     width: 100%;
+    font-size: 1rem;
 }
 
 #leaderboardList li {
     list-style-type: none;
 }
 
-/* Reduced motion for users who prefer it */
 @media (prefers-reduced-motion: reduce) {
     #card {
-        transition: none; /* Disabled card animations for users with reduced motion preference */
+        transition: none;
     }
+}
+
+footer p {
+    color: #000;
 }
