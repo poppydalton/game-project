@@ -38,6 +38,8 @@ Bootstrap 5
 # Resource Links
 [Bootstrap NavBar Link](https://getbootstrap.com/docs/5.3/components/navbar/)
 
+[W3Schools Unicode Symbols](https://www.w3schools.com/charsets/ref_utf_symbols_intro.asp)
+
 [W3Schools JavaScript Tutorial Link](https://www.w3schools.com/js/)
 
 [W3Schools CSS Tutorial Link ](https://www.w3schools.com/css/) 
