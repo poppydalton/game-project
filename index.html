@@ -5,35 +5,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Red or Black Card Game</title>
-    <!-- Preconnect for Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet"> <!-- Added Google Font -->
-    <!-- Bootstrap CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap" rel="stylesheet"> 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="styles/game.css" rel="stylesheet">
 </head>
 <body>
-    <div class="container py-5">
-        <!-- Navbar with How to Play, Leaderboard, and Reset buttons -->
+    <a href="#main-content" class="visually-hidden focus-visible">Skip to main content</a>
+    <main class="container py-5" id="main-content">
         <nav class="navbar navbar-expand-lg navbar-light bg-light">
             <div class="container-fluid">
-                <a class="navbar-brand" href="#">Red or Black Card Game</a>
+                <span class="navbar-brand">Red or Black Card Game</span>
                 <div class="d-flex">
-                    <button id="howToPlayBtn" class="btn btn-info ms-3">How to Play</button> <!-- Changed to "How to Play" -->
+                    <button id="howToPlayBtn" class="btn btn-info ms-3">How to Play</button> 
                     <button id="leaderboardBtn" class="btn btn-info ms-3">Leaderboard</button>
                     <button id="resetBtn" class="btn btn-warning ms-3" disabled>Reset</button>
                     <button id="stopBtn" class="btn btn-secondary ms-3" disabled>Stop</button>
                 </div>
             </div>
         </nav>
-        <!-- Name Input Section -->
         <div id="nameSection" class="text-center mt-5">
-            <h2>Enter Your Name to Play</h2>
-            <input type="text" id="playerName" class="form-control" placeholder="Your name" required>
-            <button id="startGameBtn" class="btn btn-primary mt-3">Start Game</button>
+            <form id="nameForm">
+                <h2 id="nameInstruction">Enter Your Name to Play</h2>
+                <label for="playerName" class="form-label">Your Name:</label>
+                <input type="text" id="playerName" class="form-control" placeholder="Your name" required aria-describedby="nameInstruction">
+                <button id="startGameBtn" class="btn btn-primary mt-3" type="submit">Start Game</button>
+            </form>
         </div>
-        <!-- Game Area -->
         <div id="gameSection" class="d-none">
             <div id="score">Score: 0</div>
             <div id="timer">Time: 00:00</div>
@@ -43,7 +42,6 @@
                 <button id="blackBtn" class="btn btn-dark" aria-label="Choose Black for spades and clubs">Black</button>
             </div>
         </div>
-        <!-- Leaderboard Modal -->
         <div class="modal fade" id="leaderboardModal" tabindex="-1" aria-labelledby="leaderboardModalLabel" aria-hidden="true">
             <div class="modal-dialog">
                 <div class="modal-content">
@@ -52,27 +50,23 @@
                         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                     </div>
                     <div class="modal-body">
-                        <ul id="leaderboardList">
-                            <!-- Leaderboard Entries will go here -->
+                        <ul id="leaderboardList" aria-label="Leaderboard entries">
                         </ul>
                         <button id="resetLeaderboardBtn" class="btn btn-danger">Reset Leaderboard</button>
                     </div>
                 </div>
             </div>
         </div>
-        <!-- Footer with GitHub links -->
         <footer class="mt-5 text-center">
             <p>
                 <a href="https://github.com/poppydalton" target="_blank">Dev Profile</a> |
                 <a href="https://github.com/poppydalton/game-project" target="_blank">GitHub Repo</a> |
                 <a href="https://validator.unl.edu/?showsource=yes&doc=https%3A%2F%2Fgithub.com%2Fpoppydalton%2Fgame-project">Nu Validator</a> |
                 <a href="https://wave.webaim.org/report#/https://github.com/poppydalton/game-project">WAVE Accessibility Checker</a> |
-                <a href="https://yourlivesite.com" target="_blank">Live Site</a> |
                 <a href="https://github.com/poppydalton/game-project/blob/main/README.md">README</a>
             </p>
         </footer>
-    </div>
-    <!-- Bootstrap JS & jQuery -->
+    </main>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
     <script src="scripts/game.js"></script>
 </body>
