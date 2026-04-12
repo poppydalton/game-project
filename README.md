@@ -42,6 +42,8 @@ Bootstrap 5
 
 [W3Schools CSS Tutorial Link ](https://www.w3schools.com/css/) 
 
+[Google Font](https://fonts.google.com/selection/embed)
+
 I used ChatGpt and Co-Pilot to help identify any errors and to help complete blocks of code.
 
 # Code Snippet
