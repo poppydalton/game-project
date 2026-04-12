@@ -62,4 +62,4 @@ The saveHighScore() function saves your score and time to your browser. The getH
 
 # WireFrame
 
-<img width="522" height="694" alt="wireframe" src="https://github.com/user-attachments/assets/2317b26d-1315-455b-ae9f-38373a218846" />
+ADD IMAGE
